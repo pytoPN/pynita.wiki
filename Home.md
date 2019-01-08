@@ -1,1 +1,3 @@
 Welcome to the pynita wiki!
+
+pyNITA is the python implementation of Noise Insensitive Trajectory Algorithm (NITA). Please refer to the Scientific Reports article for detailed description of NITA and its application. The pyNITA workflow documentation is a “know how to use pyNITA” for ecological applications that involves vegetation change/disturbance, recovery, degradation, etc. The step-by-step process in this documentation will walk you through the individual workflow process, including the necessary input files required by pyNITA and clear instructions on how to run the model with proper illustrations (e.g., figures and tables).
